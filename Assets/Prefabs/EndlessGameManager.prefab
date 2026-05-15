@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4216031273258817830
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 164515666648609934}
+  - component: {fileID: 2767872935470274183}
+  m_Layer: 0
+  m_Name: EndlessGameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &164515666648609934
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4216031273258817830}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -37.87318, y: -29.89784, z: -6.44997}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2767872935470274183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4216031273258817830}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5b7cd34faebafc4db080707e5d36e09, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EndlessGameManager
+  playerPrefab: {fileID: 8586195611739898258, guid: 1814c6129ba8e6f47ab1e7728202bfc5, type: 3}
+  playerSpawnPoint: {fileID: 0}
+  spawnPlayerOnStart: 1
+  enemyPrefab: {fileID: 437221687095328277, guid: 4d4fb859fe233b346af47e3d955ef9cf, type: 3}
+  bossPrefab: {fileID: 5054332619254495227, guid: 9d462990eae85b947afa0f2710d20af8, type: 3}
+  arenaCenter: {fileID: 0}
+  spawnRadius: 60
+  minDistanceFromPlayer: 15
+  minDistanceBetweenEnemies: 5
+  spawnAttempts: 50
+  totalTime: 600
+  timeBetweenPhases: 3
+  startEnemies: 4
+  enemiesIncreasePerPhase: 1
+  currentPhase: 0
+  score: 0
+  ui: {fileID: 0}
+  victoryUI: {fileID: 0}

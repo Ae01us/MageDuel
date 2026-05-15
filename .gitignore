@@ -1,0 +1,23 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+GameDev/
+*.pidb
+*.suo
+*.userprefs
+*.unityproj
+*.booproj
+.DS_Store
+Thumbs.db
+Assets/asoliddev - Low Poly Fantasy Warrior/
+Assets/DemonBoss4/
+Assets/N2Studio/
+Assets/Polytope Studio/
+Assets/Sinister_Heart/
+Assets/TextureHaven/
+Assets/VFXPACK_FIRE_WALLCOEUR/
+Assets/TextMesh Pro/
